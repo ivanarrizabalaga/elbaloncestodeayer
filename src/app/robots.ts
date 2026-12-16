@@ -1,9 +1,9 @@
 import type { MetadataRoute } from "next";
-import { siteOrigin } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 // Public pages are indexable; private areas and one-off links are not.
-export default async function robots(): Promise<MetadataRoute.Robots> {
-  const origin = await siteOrigin();
+// Static (no request headers), so it is built once instead of running a function per request.
+export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
@@ -19,6 +19,6 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
         "/foto/*/retirar",
       ],
     },
-    sitemap: `${origin}/sitemap.xml`,
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }
