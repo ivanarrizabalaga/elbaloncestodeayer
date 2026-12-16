@@ -10,7 +10,7 @@ No secrets in this file or anywhere in the repo. They live in the providers, in 
 |---|---|---|
 | Domain `elbaloncestodeayer.com` | Namecheap (registrar) | Nameservers point to Cloudflare |
 | DNS | Cloudflare | All records "DNS only" (grey cloud) |
-| Web app | Vercel (Hobby) | Project `elbaloncestodeayer`, functions in `dub1` (Dublin) |
+| Web app | Vercel (Pro since 2026-12-13, see SPEC §12) | Project `elbaloncestodeayer`, functions in `dub1` (Dublin) |
 | Database + Auth | Supabase (Free) | Project `elbaloncestodeayer`, ref `nardwkpviokncuyuinmq`, `eu-west-1` (Ireland) |
 | Email (magic links) | Resend (Free) | Domain `mail.elbaloncestodeayer.com`, `eu-west-1` |
 | Images | Cloudflare R2 | 4 buckets in the EU jurisdiction (production and dev × public and originals) |
