@@ -8,6 +8,9 @@ export const CONTACT_EMAIL = "hola@elbaloncestodeayer.com";
 export const INSTAGRAM_URL = "https://www.instagram.com/elbaloncestodeayer/";
 export const YOUTUBE_URL = "https://www.youtube.com/@ElBaloncestoDeAyer";
 
+// Production URL, for files that must not depend on the request (robots.txt is built once).
+export const SITE_URL = "https://elbaloncestodeayer.com";
+
 // Absolute URL of this deployment, for share links (works locally, on previews and in production).
 export async function siteOrigin(): Promise<string> {
   const h = await headers();
