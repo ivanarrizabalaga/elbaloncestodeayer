@@ -50,7 +50,7 @@ Vercel records must stay **DNS only**: with the orange proxy Vercel cannot issue
   - 06:00 UTC, `/api/keep-alive`: a light query so Supabase Free does not pause the project after a week of inactivity.
   - 07:00 UTC, `/api/mention-digest`: the mention emails (one per person and day, at most 50 per run and 1,500 a month; paused and counted in `/admin/avisos`). To send it by hand: `curl -H "Authorization: Bearer $CRON_SECRET" https://elbaloncestodeayer.com/api/mention-digest`.
 - Web Analytics enabled in the project (Analytics tab). The `<Analytics />` component in the root layout sends page views; it only reports on deployments, not in local dev.
-- Bots: `src/app/robots.ts` asks SEO crawlers and GPTBot to stay out. `meta-webindexer` requests paths `robots.txt` disallows, so it needs a Firewall custom rule, set by hand in the dashboard: User Agent contains `meta-webindexer` → Deny. Never match on `facebookexternalhit` or just `meta`: the former makes the link previews in WhatsApp and Facebook. Hobby allows 3 custom rules.
+- Bots: `src/app/robots.ts` asks SEO crawlers, GPTBot and Exa to stay out. `meta-webindexer` requests paths `robots.txt` disallows, so it needs a Firewall custom rule, set by hand in the dashboard: User Agent contains `meta-webindexer` → Deny. Never match on `facebookexternalhit` or just `meta`: the former makes the link previews in WhatsApp and Facebook. Hobby allows 3 custom rules.
 - Previews use the production database (there is only one Supabase project). Signing in does not work on previews: magic links always point to the production domain.
 
 ## Supabase

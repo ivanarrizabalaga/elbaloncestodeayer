@@ -8,6 +8,10 @@ const BLOCKED_BOTS = [
   "AhrefsBot",
   "SemrushBot",
   "SERankingBacklinksBot",
+  "MJ12bot",
+  "DotBot",
+  "ExaSearchBot",
+  "ExaSearchBot-Images",
 ];
 
 // Public pages are indexable; private areas and one-off links are not.
